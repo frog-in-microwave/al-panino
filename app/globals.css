@@ -344,7 +344,8 @@ html[dir="rtl"] body {
 @media (min-width: 768px) {
   .nav-blocks-grid {
     display: grid;
-    grid-template-columns: repeat(8, 1fr);
+    grid-auto-flow: column;
+    grid-auto-columns: minmax(0, 1fr);
     gap: 8px;
   }
   #category-nav.is-sticky {
@@ -352,7 +353,8 @@ html[dir="rtl"] body {
   }
   #category-nav.is-sticky .nav-blocks-grid {
     display: grid;
-    grid-template-columns: repeat(8, 1fr);
+    grid-auto-flow: column;
+    grid-auto-columns: minmax(0, 1fr);
     gap: 6px;
     overflow-x: visible;
   }

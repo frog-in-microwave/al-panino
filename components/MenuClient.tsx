@@ -90,7 +90,7 @@ export default function MenuClient({ initialLang }: { initialLang: Language }) {
     return textObj[lang] || textObj.en || "";
   };
 
-  // Helper to shift mobile collapsed slider to show the active row (first 4 vs bottom 4)
+  // Helper to shift mobile collapsed slider to show the active 4-item page
   const shiftSliderToActiveRow = (catId: string, smooth: boolean = true) => {
     const container = navScrollRef.current;
     if (!container) return;
@@ -100,10 +100,10 @@ export default function MenuClient({ initialLang }: { initialLang: Language }) {
     const activeIdx = categories.findIndex((c) => c.id === catId);
     if (activeIdx < 0) return;
 
-    const isBottomRow = activeIdx >= 4;
+    const pageStartIdx = Math.floor(activeIdx / 4) * 4;
     const isRTL = document.documentElement.dir === "rtl";
 
-    if (!isBottomRow) {
+    if (pageStartIdx === 0) {
       container.scrollTo({
         left: 0,
         behavior: smooth ? "smooth" : "auto",
@@ -116,13 +116,19 @@ export default function MenuClient({ initialLang }: { initialLang: Language }) {
         return;
       }
 
-      const child4 = container.children[4] as HTMLElement | undefined;
-      const childOffset = child4 ? child4.offsetLeft : 0;
+      const targetChild = container.children[pageStartIdx] as HTMLElement | undefined;
       const maxScroll = Math.max(0, container.scrollWidth - container.clientWidth);
+      const isLastPage = pageStartIdx + 4 >= categories.length;
 
-      let targetLeft = childOffset > 0 ? childOffset : maxScroll;
-      if (isRTL) {
-        targetLeft = -maxScroll;
+      let targetLeft: number;
+      if (isLastPage) {
+        targetLeft = isRTL ? -maxScroll : maxScroll;
+      } else if (targetChild) {
+        targetLeft = isRTL
+          ? -(container.scrollWidth - (targetChild.offsetLeft + targetChild.offsetWidth))
+          : targetChild.offsetLeft;
+      } else {
+        targetLeft = isRTL ? -maxScroll : maxScroll;
       }
 
       container.scrollTo({
@@ -132,7 +138,7 @@ export default function MenuClient({ initialLang }: { initialLang: Language }) {
 
       if (isRTL && container.scrollLeft === 0 && maxScroll > 0) {
         container.scrollTo({
-          left: maxScroll,
+          left: isLastPage ? maxScroll : Math.abs(targetLeft),
           behavior: smooth ? "smooth" : "auto",
         });
       }

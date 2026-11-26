@@ -7,7 +7,7 @@
       "en": "Mozzarella Sticks (5 pcs)",
       "ar": "أصابع جبنة موزاريلا (٥ قطع)"
     },
-    "price": "350,000 L.L.",
+    "price": "400,000 L.L.",
     "description": {
       "en": "5 pieces of crispy golden breaded mozzarella sticks served hot with cocktail sauce.",
       "ar": "٥ أصابع من جبنة الموزاريلا المقلية المقرمشة والذهبية تقدم ساخنة مع صوص الكوكتيل."
@@ -23,7 +23,7 @@
       "en": "Onion Rings (10 pcs)",
       "ar": "حلقات بصل مقرمشة (١٠ قطع)"
     },
-    "price": "300,000 L.L.",
+    "price": "350,000 L.L.",
     "description": {
       "en": "10 pieces of golden crunchy battered onion rings served with cocktail sauce.",
       "ar": "١٠ حلقات من البصل المقرمش المغطى بالخلطة الذهبية اللذيذة يقدم مع صوص الكوكتيل."
@@ -39,7 +39,7 @@
       "en": "French Fries (Medium)",
       "ar": "بطاطا مقلية (وسط)"
     },
-    "price": "300,000 L.L.",
+    "price": "250,000 L.L.",
     "description": {
       "en": "Crispy hot golden salted french fries (medium portion).",
       "ar": "علبة بطاطا مقلية مقرمشة وذهبية طازجة (حجم وسط)."
@@ -87,7 +87,7 @@
       "en": "Potato Wedges (Large)",
       "ar": "بطاطا ودجز (كبير)"
     },
-    "price": "500,000 L.L.",
+    "price": "600,000 L.L.",
     "description": {
       "en": "Large portion of seasoned golden potato wedges served with cocktail sauce.",
       "ar": "حجم كبير من أجنحة البطاطا الودجز المقرمشة مع صوص الكوكتيل الشهي."
@@ -125,6 +125,18 @@
       "ar": "حجم كبير من البطاطا الكيرلي المقرمشة تقدم مع صوص الجبنة الشيدر اللذيذ."
     },
     "image": "/data/images/curly-fries-large.avif",
+    "isAvailable": true
+  },
+  {
+    "id": "sauce",
+    "categoryId": "appetizers",
+    "order": 9,
+    "name": {
+      "en": "Sauce",
+      "ar": "صوص"
+    },
+    "price": "100,000 L.L.",
+    "image": "/data/layout_images/logo_pic.avif",
     "isAvailable": true
   },
   {
@@ -240,9 +252,21 @@
     "isAvailable": true
   },
   {
-    "id": "cheese-filet-steak-wrap",
+    "id": "supreme-wrap",
     "categoryId": "wraps",
     "order": 4,
+    "name": {
+      "en": "Supreme Wrap",
+      "ar": "راب سوبريم"
+    },
+    "price": "500,000 L.L.",
+    "image": "/data/layout_images/logo_pic.avif",
+    "isAvailable": true
+  },
+  {
+    "id": "cheese-filet-steak-wrap",
+    "categoryId": "wraps",
+    "order": 5,
     "name": {
       "en": "Cheese Filet Steak Wrap",
       "ar": "راب تشيز فيليه ستيك"
@@ -272,25 +296,9 @@
     "isAvailable": true
   },
   {
-    "id": "francisco-sub",
-    "categoryId": "sandwiches",
-    "order": 2,
-    "name": {
-      "en": "Francisco Sub",
-      "ar": "سندويش فرانسيسكو"
-    },
-    "price": "500,000 L.L.",
-    "description": {
-      "en": "Special house-marinated grilled chicken, soya seasoning, melted mozzarella, sweet corn, and crisp iceberg lettuce.",
-      "ar": "دجاج مشوي متبل بخلطة الفرانسبسكو الخاصة مع صويا، جبنة موزاريلا ذائبة، ذرة حلوة وخس آيسبيرغ مقرمش."
-    },
-    "image": "/data/images/francisco-sub.avif",
-    "isAvailable": true
-  },
-  {
     "id": "fajita-sandwich",
     "categoryId": "sandwiches",
-    "order": 3,
+    "order": 2,
     "name": {
       "en": "Chicken Fajita Sub",
       "ar": "سندويش فاهيتا دجاج"
@@ -304,9 +312,41 @@
     "isAvailable": true
   },
   {
-    "id": "burrito-sandwich",
+    "id": "francisco-sub",
+    "categoryId": "sandwiches",
+    "order": 3,
+    "name": {
+      "en": "Francisco Sub (Big)",
+      "ar": "سندويش فرانسيسكو (كبير)"
+    },
+    "price": "500,000 L.L.",
+    "description": {
+      "en": "Special house-marinated grilled chicken, soya seasoning, melted mozzarella, sweet corn, and crisp iceberg lettuce.",
+      "ar": "دجاج مشوي متبل بخلطة الفرانسبسكو الخاصة مع صويا، جبنة موزاريلا ذائبة، ذرة حلوة وخس آيسبيرغ مقرمش."
+    },
+    "image": "/data/images/francisco-sub.avif",
+    "isAvailable": true
+  },
+  {
+    "id": "francisco-sub-small",
     "categoryId": "sandwiches",
     "order": 4,
+    "name": {
+      "en": "Francisco Sub (Small)",
+      "ar": "سندويش فرانسيسكو (صغير)"
+    },
+    "price": "350,000 L.L.",
+    "description": {
+      "en": "Special house-marinated grilled chicken, soya seasoning, melted mozzarella, sweet corn, and crisp iceberg lettuce.",
+      "ar": "دجاج مشوي متبل بخلطة الفرانسبسكو الخاصة مع صويا، جبنة موزاريلا ذائبة، ذرة حلوة وخس آيسبيرغ مقرمش."
+    },
+    "image": "/data/images/francisco-sub.avif",
+    "isAvailable": true
+  },
+  {
+    "id": "burrito-sandwich",
+    "categoryId": "sandwiches",
+    "order": 5,
     "name": {
       "en": "Chicken Burrito Sub",
       "ar": "سندويش بوريتو دجاج"
@@ -322,10 +362,10 @@
   {
     "id": "mexican-chicken-sub",
     "categoryId": "sandwiches",
-    "order": 5,
+    "order": 6,
     "name": {
-      "en": "Mexican Chicken Sub",
-      "ar": "سندويش مكسيكانو دجاج"
+      "en": "Mexican Chicken Sub (Big)",
+      "ar": "سندويش مكسيكانو دجاج (كبير)"
     },
     "price": "450,000 L.L.",
     "description": {
@@ -336,12 +376,28 @@
     "isAvailable": true
   },
   {
+    "id": "mexican-chicken-sub-small",
+    "categoryId": "sandwiches",
+    "order": 7,
+    "name": {
+      "en": "Mexican Chicken Sub (Small)",
+      "ar": "سندويش مكسيكانو دجاج (صغير)"
+    },
+    "price": "300,000 L.L.",
+    "description": {
+      "en": "Zesty Mexican-spiced chicken, sautéed onions, colorful bell peppers, sweet corn, pickles, iceberg lettuce, melted mozzarella, and cocktail sauce.",
+      "ar": "دجاج متبل على الطريقة المكسيكية مع بصل، فليفلة، ذرة، مخلل، خس آيسبيرغ، موزاريلا وصوص كوكتيل."
+    },
+    "image": "/data/images/mexican-chicken-sub.avif",
+    "isAvailable": true
+  },
+  {
     "id": "chinese-chicken-sub",
     "categoryId": "sandwiches",
-    "order": 6,
+    "order": 8,
     "name": {
-      "en": "Chinese Chicken Sub",
-      "ar": "سندويش تشاينيز دجاج"
+      "en": "Chinese Chicken Sub (Big)",
+      "ar": "سندويش تشاينيز دجاج (كبير)"
     },
     "price": "450,000 L.L.",
     "description": {
@@ -352,28 +408,28 @@
     "isAvailable": true
   },
   {
-    "id": "tawook-sandwich",
+    "id": "chinese-chicken-sub-small",
     "categoryId": "sandwiches",
-    "order": 7,
+    "order": 9,
     "name": {
-      "en": "Shish Tawook Sandwich",
-      "ar": "سندويش شيش طاووق"
+      "en": "Chinese Chicken Sub (Small)",
+      "ar": "سندويش تشاينيز دجاج (صغير)"
     },
-    "price": "450,000 L.L.",
+    "price": "300,000 L.L.",
     "description": {
-      "en": "Classic Lebanese grilled chicken tawook skewers with rich garlic cream, crispy fries, pickles, coleslaw, and ketchup.",
-      "ar": "قطع شيش طاووق طرية مشوية على الفحم مع كريم الثوم الأصلي، بطاطا مقلية، مخلل، سلطة كولسلو وكاتشب."
+      "en": "Tender chicken cooked with Asian seasonings, sweet corn, pickles, crisp iceberg lettuce, and signature sauce blanche.",
+      "ar": "قطع دجاج متبلة بخلطة صينية شهية مع ذرة حلوة، مخلل، خس آيسبيرغ وصوص بلانش الأبيض المميز."
     },
-    "image": "/data/images/tawook-sandwich.avif",
+    "image": "/data/images/chinese-chicken-sub.avif",
     "isAvailable": true
   },
   {
     "id": "escalope-sub",
     "categoryId": "sandwiches",
-    "order": 8,
+    "order": 10,
     "name": {
-      "en": "Chicken Escalope Sub",
-      "ar": "سندويش إسكالوب دجاج"
+      "en": "Chicken Escalope Sub (Big)",
+      "ar": "سندويش إسكالوب دجاج (كبير)"
     },
     "price": "450,000 L.L.",
     "description": {
@@ -384,12 +440,28 @@
     "isAvailable": true
   },
   {
+    "id": "escalope-sub-small",
+    "categoryId": "sandwiches",
+    "order": 11,
+    "name": {
+      "en": "Chicken Escalope Sub (Small)",
+      "ar": "سندويش إسكالوب دجاج (صغير)"
+    },
+    "price": "300,000 L.L.",
+    "description": {
+      "en": "Crispy breaded golden chicken escalope fillet with cocktail sauce, ketchup, pickles, french fries, and crunchy coleslaw.",
+      "ar": "صدر دجاج إسكالوب بانيه مقلي مقرمش مع صوص كوكتيل، كاتشب، مخلل، بطاطا مقلية وسلطة كولسلو."
+    },
+    "image": "/data/images/escalope-sub.avif",
+    "isAvailable": true
+  },
+  {
     "id": "crispy-sub",
     "categoryId": "sandwiches",
-    "order": 9,
+    "order": 12,
     "name": {
-      "en": "Crispy Chicken Sub",
-      "ar": "سندويش كرسبي دجاج"
+      "en": "Crispy Chicken Sub (Big)",
+      "ar": "سندويش كرسبي دجاج (كبير)"
     },
     "price": "450,000 L.L.",
     "description": {
@@ -400,25 +472,105 @@
     "isAvailable": true
   },
   {
-    "id": "steak-sub",
+    "id": "crispy-sub-small",
     "categoryId": "sandwiches",
-    "order": 10,
+    "order": 13,
     "name": {
-      "en": "Steak Sub",
-      "ar": "ستيك صب لحم"
+      "en": "Crispy Chicken Sub (Small)",
+      "ar": "سندويش كرسبي دجاج (صغير)"
     },
-    "price": "600,000 L.L.",
+    "price": "300,000 L.L.",
     "description": {
-      "en": "Grilled tender beef steak with soya seasoning, sweet corn, crunchy pickles, sliced tomatoes, fresh iceberg lettuce, and melted mozzarella.",
-      "ar": "شرائح لحم بقر مشوية مع صوص صويا، ذرة، مخلل، بندورة طازجة، خس آيسبيرغ وجبنة موزاريلا ذائبة."
+      "en": "Crunchy fried chicken strips with melted cheddar cheese, cocktail sauce, crunchy pickles, fries, and fresh coleslaw.",
+      "ar": "أصابع دجاج كرسبي مقرمشة ذهبية مع جبنة شيدر، صوص كوكتيل، مخلل، بطاطا مقلية وسلطة كولسلو."
     },
-    "image": "/data/images/steak-sub.avif",
+    "image": "/data/images/crispy-sub.avif",
+    "isAvailable": true
+  },
+  {
+    "id": "tawook-sandwich",
+    "categoryId": "sandwiches",
+    "order": 14,
+    "name": {
+      "en": "Shish Tawook Sandwich (Big)",
+      "ar": "سندويش شيش طاووق (كبير)"
+    },
+    "price": "400,000 L.L.",
+    "description": {
+      "en": "Classic Lebanese grilled chicken tawook skewers with rich garlic cream, crispy fries, pickles, coleslaw, and ketchup.",
+      "ar": "قطع شيش طاووق طرية مشوية على الفحم مع كريم الثوم الأصلي، بطاطا مقلية، مخلل، سلطة كولسلو وكاتشب."
+    },
+    "image": "/data/images/tawook-sandwich.avif",
+    "isAvailable": true
+  },
+  {
+    "id": "tawook-sandwich-small",
+    "categoryId": "sandwiches",
+    "order": 15,
+    "name": {
+      "en": "Shish Tawook Sandwich (Small)",
+      "ar": "سندويش شيش طاووق (صغير)"
+    },
+    "price": "250,000 L.L.",
+    "description": {
+      "en": "Classic Lebanese grilled chicken tawook skewers with rich garlic cream, crispy fries, pickles, coleslaw, and ketchup.",
+      "ar": "قطع شيش طاووق طرية مشوية على الفحم مع كريم الثوم الأصلي، بطاطا مقلية، مخلل، سلطة كولسلو وكاتشب."
+    },
+    "image": "/data/images/tawook-sandwich.avif",
+    "isAvailable": true
+  },
+  {
+    "id": "chicken-sandwich",
+    "categoryId": "sandwiches",
+    "order": 16,
+    "name": {
+      "en": "Chicken Sandwich (Big)",
+      "ar": "سندويش دجاج (كبير)"
+    },
+    "price": "400,000 L.L.",
+    "image": "/data/layout_images/logo_pic.avif",
+    "isAvailable": true
+  },
+  {
+    "id": "chicken-sandwich-small",
+    "categoryId": "sandwiches",
+    "order": 17,
+    "name": {
+      "en": "Chicken Sandwich (Small)",
+      "ar": "سندويش دجاج (صغير)"
+    },
+    "price": "250,000 L.L.",
+    "image": "/data/layout_images/logo_pic.avif",
+    "isAvailable": true
+  },
+  {
+    "id": "sawda-sandwich",
+    "categoryId": "sandwiches",
+    "order": 18,
+    "name": {
+      "en": "Sawda Sandwich (Big)",
+      "ar": "سندويش سودة (كبير)"
+    },
+    "price": "400,000 L.L.",
+    "image": "/data/layout_images/logo_pic.avif",
+    "isAvailable": true
+  },
+  {
+    "id": "sawda-sandwich-small",
+    "categoryId": "sandwiches",
+    "order": 19,
+    "name": {
+      "en": "Sawda Sandwich (Small)",
+      "ar": "سندويش سودة (صغير)"
+    },
+    "price": "250,000 L.L.",
+    "image": "/data/layout_images/logo_pic.avif",
     "isAvailable": true
   },
   {
     "id": "philadelphia-sub",
     "categoryId": "sandwiches",
-    "order": 11,
+    "order": 20,
     "name": {
       "en": "Philadelphia Steak Sub",
       "ar": "فيلادلفيا ستيك صب"
@@ -432,9 +584,25 @@
     "isAvailable": true
   },
   {
+    "id": "steak-sub",
+    "categoryId": "sandwiches",
+    "order": 21,
+    "name": {
+      "en": "Steak Sub",
+      "ar": "ستيك صب لحم"
+    },
+    "price": "600,000 L.L.",
+    "description": {
+      "en": "Grilled tender beef steak with soya seasoning, sweet corn, crunchy pickles, sliced tomatoes, fresh iceberg lettuce, and melted mozzarella.",
+      "ar": "شرائح لحم بقر مشوية مع صوص صويا، ذرة، مخلل، بندورة طازجة، خس آيسبيرغ وجبنة موزاريلا ذائبة."
+    },
+    "image": "/data/images/steak-sub.avif",
+    "isAvailable": true
+  },
+  {
     "id": "rosto-sub",
     "categoryId": "sandwiches",
-    "order": 12,
+    "order": 22,
     "name": {
       "en": "Rosto Beef Sub",
       "ar": "روستو لحم صب"
@@ -448,30 +616,46 @@
     "isAvailable": true
   },
   {
-    "id": "grilled-shrimp-sub",
+    "id": "shrimp-pane-sub",
     "categoryId": "sandwiches",
-    "order": 13,
+    "order": 23,
     "name": {
-      "en": "Grilled Shrimp Sub",
-      "ar": "سندويش قريدس مشوي"
+      "en": "Shrimp Pané Sub (Big)",
+      "ar": "سندويش قريدس بانيه مقلي (كبير)"
     },
-    "price": "650,000 L.L.",
+    "price": "550,000 L.L.",
     "description": {
-      "en": "Marinated grilled shrimps with creamy tartar sauce, cocktail sauce, crunchy pickles, and sweet corn.",
-      "ar": "حبات قريدس مشوية ومتبلة مع صوص تارتار وصوص كوكتيل، مخلل وذرة حلوة بخبز الصب المحمص."
+      "en": "Crispy breaded golden fried shrimps with cocktail sauce, tartar sauce, pickles, sweet corn, fresh lettuce, and french fries inside.",
+      "ar": "قريدس مقلي ذهبي مقرمش مع صوص كوكتيل، صوص تارتار، مخلل، ذرة حلوة، خس طازج وبطاطا مقلية."
     },
-    "image": "/data/images/grilled-shrimp-sub.avif",
+    "image": "/data/images/shrimp-pane-sub.avif",
+    "isAvailable": true
+  },
+  {
+    "id": "shrimp-pane-sub-small",
+    "categoryId": "sandwiches",
+    "order": 24,
+    "name": {
+      "en": "Shrimp Pané Sub (Small)",
+      "ar": "سندويش قريدس بانيه مقلي (صغير)"
+    },
+    "price": "350,000 L.L.",
+    "description": {
+      "en": "Crispy breaded golden fried shrimps with cocktail sauce, tartar sauce, pickles, sweet corn, fresh lettuce, and french fries inside.",
+      "ar": "قريدس مقلي ذهبي مقرمش مع صوص كوكتيل، صوص تارتار، مخلل، ذرة حلوة، خس طازج وبطاطا مقلية."
+    },
+    "image": "/data/images/shrimp-pane-sub.avif",
     "isAvailable": true
   },
   {
     "id": "hot-grilled-shrimp-sub",
     "categoryId": "sandwiches",
-    "order": 14,
+    "order": 25,
     "name": {
-      "en": "Hot Grilled Shrimp Sub",
-      "ar": "سندويش قريدس مشوي حار"
+      "en": "Hot Grilled Shrimp Sub (Big)",
+      "ar": "سندويش قريدس مشوي حار (كبير)"
     },
-    "price": "650,000 L.L.",
+    "price": "600,000 L.L.",
     "description": {
       "en": "Spicy seasoned grilled shrimps, fiery hot sauce, cocktail sauce, tartar sauce, pickles, and sweet corn.",
       "ar": "قريدس مشوي حار متبل بصلصة حارة شهية، صوص كوكتيل، صوص تارتار، مخلل مقرمش وذرة حلوة."
@@ -480,19 +664,51 @@
     "isAvailable": true
   },
   {
-    "id": "shrimp-pane-sub",
+    "id": "hot-grilled-shrimp-sub-small",
     "categoryId": "sandwiches",
-    "order": 15,
+    "order": 26,
     "name": {
-      "en": "Shrimp Pané Sub",
-      "ar": "سندويش قريدس بانيه مقلي"
+      "en": "Hot Grilled Shrimp Sub (Small)",
+      "ar": "سندويش قريدس مشوي حار (صغير)"
+    },
+    "price": "400,000 L.L.",
+    "description": {
+      "en": "Spicy seasoned grilled shrimps, fiery hot sauce, cocktail sauce, tartar sauce, pickles, and sweet corn.",
+      "ar": "قريدس مشوي حار متبل بصلصة حارة شهية، صوص كوكتيل، صوص تارتار، مخلل مقرمش وذرة حلوة."
+    },
+    "image": "/data/images/hot-grilled-shrimp-sub.avif",
+    "isAvailable": true
+  },
+  {
+    "id": "grilled-shrimp-sub",
+    "categoryId": "sandwiches",
+    "order": 27,
+    "name": {
+      "en": "Grilled Shrimp Sub (Big)",
+      "ar": "سندويش قريدس مشوي (كبير)"
     },
     "price": "600,000 L.L.",
     "description": {
-      "en": "Crispy breaded golden fried shrimps with cocktail sauce, tartar sauce, pickles, sweet corn, fresh lettuce, and french fries inside.",
-      "ar": "قريدس مقلي ذهبي مقرمش مع صوص كوكتيل، صوص تارتار، مخلل، ذرة حلوة، خس طازج وبطاطا مقلية."
+      "en": "Marinated grilled shrimps with creamy tartar sauce, cocktail sauce, crunchy pickles, and sweet corn.",
+      "ar": "حبات قريدس مشوية ومتبلة مع صوص تارتار وصوص كوكتيل، مخلل وذرة حلوة بخبز الصب المحمص."
     },
-    "image": "/data/images/shrimp-pane-sub.avif",
+    "image": "/data/images/grilled-shrimp-sub.avif",
+    "isAvailable": true
+  },
+  {
+    "id": "grilled-shrimp-sub-small",
+    "categoryId": "sandwiches",
+    "order": 28,
+    "name": {
+      "en": "Grilled Shrimp Sub (Small)",
+      "ar": "سندويش قريدس مشوي (صغير)"
+    },
+    "price": "400,000 L.L.",
+    "description": {
+      "en": "Marinated grilled shrimps with creamy tartar sauce, cocktail sauce, crunchy pickles, and sweet corn.",
+      "ar": "حبات قريدس مشوية ومتبلة مع صوص تارتار وصوص كوكتيل، مخلل وذرة حلوة بخبز الصب المحمص."
+    },
+    "image": "/data/images/grilled-shrimp-sub.avif",
     "isAvailable": true
   },
   {
@@ -512,19 +728,19 @@
     "isAvailable": true
   },
   {
-    "id": "panino-steak-ciabata",
+    "id": "zinger-supreme-ciabata",
     "categoryId": "ciabata",
     "order": 2,
     "name": {
-      "en": "Panino Steak Ciabatta",
-      "ar": "تشاباتا بانينو ستيك"
+      "en": "Zinger Supreme Ciabatta",
+      "ar": "تشاباتا زنجر سوبريم"
     },
-    "price": "650,000 L.L.",
+    "price": "600,000 L.L.",
     "description": {
-      "en": "Grilled beef steak, sautéed onions, fresh mushrooms, signature panino sauce, and melted mozzarella in pressed ciabatta.",
-      "ar": "شرائح لحم بقر ستيك، فطر طازج، بصل مكرمل، صوص البانينو الخاص وموزاريلا ذائبة بخبز التشاباتا المحمص."
+      "en": "Crispy fried zinger chicken, smoked turkey, cheddar sauce, burrito sauce, mayonnaise, BBQ sauce, sliced tomatoes, and iceberg lettuce in pressed ciabatta.",
+      "ar": "دجاج زنجر حار مقرمش، حبش مدخن، صوص شيدر، صوص بوريتو، مايونيز، باربيكيو، بندورة وخس آيسبيرغ بخبز التشاباتا."
     },
-    "image": "/data/images/panino-steak-ciabata.avif",
+    "image": "/data/images/zinger-supreme-ciabata.avif",
     "isAvailable": true
   },
   {
@@ -544,25 +760,41 @@
     "isAvailable": true
   },
   {
-    "id": "zinger-supreme-ciabata",
+    "id": "panino-steak-ciabata",
     "categoryId": "ciabata",
     "order": 4,
     "name": {
-      "en": "Zinger Supreme Ciabatta",
-      "ar": "تشاباتا زنجر سوبريم"
+      "en": "Panino Steak Ciabatta",
+      "ar": "تشاباتا بانينو ستيك"
     },
     "price": "650,000 L.L.",
     "description": {
-      "en": "Crispy fried zinger chicken, smoked turkey, cheddar sauce, burrito sauce, mayonnaise, BBQ sauce, sliced tomatoes, and iceberg lettuce in pressed ciabatta.",
-      "ar": "دجاج زنجر حار مقرمش، حبش مدخن، صوص شيدر، صوص بوريتو، مايونيز، باربيكيو، بندورة وخس آيسبيرغ بخبز التشاباتا."
+      "en": "Grilled beef steak, sautéed onions, fresh mushrooms, signature panino sauce, and melted mozzarella in pressed ciabatta.",
+      "ar": "شرائح لحم بقر ستيك، فطر طازج، بصل مكرمل، صوص البانينو الخاص وموزاريلا ذائبة بخبز التشاباتا المحمص."
     },
-    "image": "/data/images/zinger-supreme-ciabata.avif",
+    "image": "/data/images/panino-steak-ciabata.avif",
+    "isAvailable": true
+  },
+  {
+    "id": "classic-beef-burger",
+    "categoryId": "beef-burger",
+    "order": 1,
+    "name": {
+      "en": "Classic Cheeseburger",
+      "ar": "كلاسيك تشيز برغر لحم"
+    },
+    "price": "550,000 L.L.",
+    "description": {
+      "en": "Charbroiled beef patty topped with melted cheddar, cocktail sauce, crunchy pickles, fresh sliced tomato, and iceberg lettuce.",
+      "ar": "قرص لحم بقر مشوي مع جبنة شيدر ذائبة، صوص كوكتيل، مخلل، شرائح بندورة طازجة وخس آيسبيرغ."
+    },
+    "image": "/data/images/classic-beef-burger.avif",
     "isAvailable": true
   },
   {
     "id": "lebanese-beef-burger",
     "categoryId": "beef-burger",
-    "order": 1,
+    "order": 2,
     "name": {
       "en": "Lebanese Beef Burger",
       "ar": "برغر لحم لبناني كلاسيك"
@@ -573,22 +805,6 @@
       "ar": "قرص لحم بقر مشوي على الطريقة اللبنانية الأصيلة مع سلطة كولسلو، كاتشب وبطاطا مقلية داخل الخبز."
     },
     "image": "/data/images/lebanese-beef-burger.avif",
-    "isAvailable": true
-  },
-  {
-    "id": "classic-beef-burger",
-    "categoryId": "beef-burger",
-    "order": 2,
-    "name": {
-      "en": "Classic Cheeseburger",
-      "ar": "كلاسيك تشيز برغر لحم"
-    },
-    "price": "500,000 L.L.",
-    "description": {
-      "en": "Charbroiled beef patty topped with melted cheddar, cocktail sauce, crunchy pickles, fresh sliced tomato, and iceberg lettuce.",
-      "ar": "قرص لحم بقر مشوي مع جبنة شيدر ذائبة، صوص كوكتيل، مخلل، شرائح بندورة طازجة وخس آيسبيرغ."
-    },
-    "image": "/data/images/classic-beef-burger.avif",
     "isAvailable": true
   },
   {
@@ -727,7 +943,7 @@
       "en": "Mushroom Chicken Burger",
       "ar": "مشروم تشيكن برغر"
     },
-    "price": "550,000 L.L.",
+    "price": "600,000 L.L.",
     "description": {
       "en": "Grilled chicken breast, rich creamy mushroom sauce, cheddar sauce, mayonnaise, cocktail sauce, pickles, and crisp iceberg lettuce.",
       "ar": "صدر دجاج مشوي مع صوص الفطر الكريمي الغني، صوص شيدر، مايونيز، صوص كوكتيل، مخلل وخس آيسبيرغ."
@@ -839,7 +1055,7 @@
       "en": "Grilled Shrimp Plate",
       "ar": "صحن قريدس مشوي فاخر"
     },
-    "price": "1,400,000 L.L.",
+    "price": "1,300,000 L.L.",
     "description": {
       "en": "Premium seasoned grilled shrimps served with crispy french fries, creamy tartar sauce, cocktail sauce, and pickles.",
       "ar": "صحن قريدس مشوي متبل فاخر يقدم مع بطاطا مقلية مقرمشة، صوص تارتار، صوص كوكتيل ومخلل."
@@ -855,7 +1071,7 @@
       "en": "Fried Breaded Shrimp Plate",
       "ar": "صحن قريدس بانيه مقلي"
     },
-    "price": "1,050,000 L.L.",
+    "price": "1,100,000 L.L.",
     "description": {
       "en": "Golden crispy breaded fried shrimps served with tartar sauce, cocktail sauce, hot french fries, and pickles.",
       "ar": "صحن قريدس بانيه مقلي مقرمش يقدم مع صوص تارتار، صوص كوكتيل، بطاطا مقلية ومخلل."
@@ -896,9 +1112,25 @@
     "isAvailable": true
   },
   {
-    "id": "crispy-plate-8pcs",
+    "id": "crispy-plate-6pcs",
     "categoryId": "plates",
     "order": 10,
+    "name": {
+      "en": "Crispy Chicken Meal (6 pcs)",
+      "ar": "وجبة كرسبي (٦ قطع)"
+    },
+    "price": "800,000 L.L.",
+    "description": {
+      "en": "6 golden crispy fried chicken tenders served with french fries, coleslaw, garlic dip, pickles, and cocktail sauce.",
+      "ar": "٦ قطع دجاج كرسبي مقرمشة تقدم مع بطاطا مقلية، سلطة كولسلو، مخلل، ثوم وصوص كوكتيل."
+    },
+    "image": "/data/layout_images/logo_pic.avif",
+    "isAvailable": true
+  },
+  {
+    "id": "crispy-plate-8pcs",
+    "categoryId": "plates",
+    "order": 11,
     "name": {
       "en": "Crispy Chicken Meal (8 pcs)",
       "ar": "وجبة كرسبي (٨ قطع)"
@@ -914,7 +1146,7 @@
   {
     "id": "crispy-plate-10pcs",
     "categoryId": "plates",
-    "order": 11,
+    "order": 12,
     "name": {
       "en": "Crispy Chicken Meal (10 pcs)",
       "ar": "وجبة كرسبي (١٠ قطع)"
@@ -928,9 +1160,25 @@
     "isAvailable": true
   },
   {
+    "id": "crispy-plate-12pcs",
+    "categoryId": "plates",
+    "order": 13,
+    "name": {
+      "en": "Crispy Chicken Meal (12 pcs)",
+      "ar": "وجبة كرسبي (١٢ قطعة)"
+    },
+    "price": "1,440,000 L.L.",
+    "description": {
+      "en": "12 pieces of crunchy fried chicken strips served with large french fries, coleslaw salad, pickles, garlic dip, and cocktail sauce.",
+      "ar": "١٢ قطعة دجاج كرسبي مقرمشة تقدم مع بطاطا مقلية كبيرة، سلطة كولسلو، مخلل، ثوم وصوص كوكتيل."
+    },
+    "image": "/data/layout_images/logo_pic.avif",
+    "isAvailable": true
+  },
+  {
     "id": "crispy-plate-15pcs",
     "categoryId": "plates",
-    "order": 12,
+    "order": 14,
     "name": {
       "en": "Crispy Chicken Feast (15 pcs)",
       "ar": "وجبة كرسبي (١٥ قطعة)"
@@ -946,7 +1194,7 @@
   {
     "id": "crispy-plate-25pcs",
     "categoryId": "plates",
-    "order": 13,
+    "order": 15,
     "name": {
       "en": "Crispy Family Mega Feast (25 pcs)",
       "ar": "وجبة كرسبي عائلية ميغا (٢٥ قطعة)"
@@ -962,15 +1210,15 @@
   {
     "id": "half-grilled-chicken",
     "categoryId": "plates",
-    "order": 14,
+    "order": 16,
     "name": {
       "en": "Half Grilled Chicken Meal",
       "ar": "وجبة نصف فروج مشوي"
     },
     "price": "650,000 L.L.",
     "description": {
-      "en": "Half charcoal-grilled seasoned chicken served with golden french fries, authentic garlic whip, salad, and pickles.",
-      "ar": "نصف فروج مشوي متبل على الفحم يقدم مع بطاطا مقلية، كريم ثوم، سلطة ومخلل."
+      "en": "Half charcoal-grilled seasoned chicken served with golden french fries, rice, coleslaw, authentic garlic whip, and pickles.",
+      "ar": "نصف فروج مشوي متبل على الفحم يقدم مع بطاطا مقلية، أرز، سلطة كولسلو، كريم ثوم ومخلل."
     },
     "image": "/data/images/half-grilled-chicken.avif",
     "isAvailable": true
@@ -978,17 +1226,77 @@
   {
     "id": "whole-grilled-chicken",
     "categoryId": "plates",
-    "order": 15,
+    "order": 17,
     "name": {
       "en": "Whole Grilled Chicken Meal",
       "ar": "وجبة فروج مشوي كامل"
     },
     "price": "1,200,000 L.L.",
     "description": {
-      "en": "Whole tender grilled chicken seasoned with aromatic Mediterranean spices, served with french fries, garlic dip, fresh salad, and pickles.",
-      "ar": "فروج مشوي كامل متبل بالأعشاب والبهارات اللذيذة يقدم مع بطاطا مقلية، كريم ثوم، سلطة خضراء طازجة ومخلل."
+      "en": "Whole tender grilled chicken seasoned with aromatic Mediterranean spices, served with french fries, rice, coleslaw, garlic dip, and pickles.",
+      "ar": "فروج مشوي كامل متبل بالأعشاب والبهارات اللذيذة يقدم مع بطاطا مقلية، أرز، سلطة كولسلو، كريم ثوم ومخلل."
     },
     "image": "/data/images/whole-grilled-chicken.avif",
+    "isAvailable": true
+  },
+  {
+    "id": "soft-drink",
+    "categoryId": "drinks",
+    "order": 1,
+    "name": {
+      "en": "Soft Drink",
+      "ar": "مشروب غازي"
+    },
+    "price": "100,000 L.L.",
+    "image": "/data/layout_images/logo_pic.avif",
+    "isAvailable": true
+  },
+  {
+    "id": "water-small",
+    "categoryId": "drinks",
+    "order": 2,
+    "name": {
+      "en": "Water (Small)",
+      "ar": "ماء (صغير)"
+    },
+    "price": "30,000 L.L.",
+    "image": "/data/layout_images/logo_pic.avif",
+    "isAvailable": true
+  },
+  {
+    "id": "water-big",
+    "categoryId": "drinks",
+    "order": 3,
+    "name": {
+      "en": "Water (Big)",
+      "ar": "ماء (كبير)"
+    },
+    "price": "60,000 L.L.",
+    "image": "/data/layout_images/logo_pic.avif",
+    "isAvailable": true
+  },
+  {
+    "id": "laban",
+    "categoryId": "drinks",
+    "order": 4,
+    "name": {
+      "en": "Laban",
+      "ar": "لبن"
+    },
+    "price": "100,000 L.L.",
+    "image": "/data/layout_images/logo_pic.avif",
+    "isAvailable": true
+  },
+  {
+    "id": "sparkling-water",
+    "categoryId": "drinks",
+    "order": 5,
+    "name": {
+      "en": "Sparkling Water",
+      "ar": "مياه غازية"
+    },
+    "price": "",
+    "image": "/data/layout_images/logo_pic.avif",
     "isAvailable": true
   }
 ]

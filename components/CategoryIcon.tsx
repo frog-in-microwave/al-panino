@@ -505,6 +505,82 @@ export default function CategoryIcon({ icon, className = "" }: CategoryIconProps
         </svg>
       );
 
+    case "drinks":
+    case "fa-solid fa-cup-straw":
+      return (
+        <svg
+          viewBox="0 0 64 64"
+          className={className}
+          fill="none"
+          xmlns="http://www.w3.org/2000/svg"
+          aria-hidden="true"
+        >
+          {/* Ground Shadow */}
+          <ellipse cx="32" cy="57" rx="16" ry="3" fill="#000000" fillOpacity="0.10" />
+
+          {/* Striped Bendy Straw */}
+          <path
+            d="M35 23 L38 11 C38.5 9 40 8 42 8.5 L47 10"
+            stroke="#DC2626"
+            strokeWidth="3.5"
+            strokeLinecap="round"
+            strokeLinejoin="round"
+          />
+          <path
+            d="M35.8 19.5 L37.2 14"
+            stroke="#FFFFFF"
+            strokeWidth="1.6"
+            strokeLinecap="round"
+          />
+
+          {/* Cup Back & Soda Liquid */}
+          <path
+            d="M19 22 L23 53 C23.3 54.8 25 56 27 56 L37 56 C39 56 40.7 54.8 41 53 L45 22 Z"
+            fill="#F8FAFC"
+            stroke="#CBD5E1"
+            strokeWidth="1.4"
+          />
+          <path
+            d="M20.5 28 L23.5 52.5 C23.7 53.8 25 54.5 26.8 54.5 L37.2 54.5 C39 54.5 40.3 53.8 40.5 52.5 L43.5 28 Z"
+            fill="#EA580C"
+          />
+          <path
+            d="M21.5 34 L23.5 52.5 C23.7 53.8 25 54.5 26.8 54.5 L37.2 54.5 C39 54.5 40.3 53.8 40.5 52.5 L42.5 34 Z"
+            fill="#B91C1C"
+            fillOpacity="0.55"
+          />
+
+          {/* Ice Cubes */}
+          <rect x="24" y="29" width="6.5" height="6.5" rx="1.4" transform="rotate(-12 24 29)" fill="#E0F2FE" fillOpacity="0.85" />
+          <rect x="32.5" y="30" width="6.5" height="6.5" rx="1.4" transform="rotate(14 32.5 30)" fill="#BAE6FD" fillOpacity="0.85" />
+          <rect x="28" y="37" width="6" height="6" rx="1.4" transform="rotate(6 28 37)" fill="#E0F2FE" fillOpacity="0.7" />
+
+          {/* Fizz Bubbles */}
+          <circle cx="26" cy="46" r="1.2" fill="#FEF08A" fillOpacity="0.85" />
+          <circle cx="35" cy="48" r="1" fill="#FEF08A" fillOpacity="0.85" />
+          <circle cx="31" cy="50" r="1.4" fill="#FEF08A" fillOpacity="0.75" />
+
+          {/* Lemon Wedge on Rim */}
+          <path
+            d="M15 21 C15 16 19 13 24 15 L20 23 Z"
+            fill="#FACC15"
+            stroke="#EAB308"
+            strokeWidth="1.2"
+            strokeLinejoin="round"
+          />
+
+          {/* Cup Lid & Rim */}
+          <ellipse cx="32" cy="22" rx="14" ry="3.2" fill="#FFFFFF" stroke="#CBD5E1" strokeWidth="1.3" />
+          <path
+            d="M20 21.5 C21.5 16.5 26 14 32 14 C38 14 42.5 16.5 44 21.5 Z"
+            fill="#F1F5F9"
+            stroke="#CBD5E1"
+            strokeWidth="1.2"
+          />
+          <ellipse cx="32" cy="21.5" rx="13.5" ry="2.2" fill="#E2E8F0" />
+        </svg>
+      );
+
     default:
       if (icon.startsWith("fa-")) {
         return <i className={`${icon} ${className}`} aria-hidden="true"></i>;

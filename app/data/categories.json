@@ -70,5 +70,14 @@
       "ar": "صحون"
     },
     "icon": "plates"
+  },
+  {
+    "id": "drinks",
+    "order": 9,
+    "name": {
+      "en": "Drinks",
+      "ar": "مشروبات"
+    },
+    "icon": "drinks"
   }
 ]
