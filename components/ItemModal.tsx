@@ -50,6 +50,8 @@ export default function ItemModal({ product, lang, onClose }: ItemModalProps) {
     return textObj[lang] || textObj.en || "";
   };
 
+  const description = product ? getText(product.description).trim() : "";
+
   return (
     <div
       id="item-modal"
@@ -97,11 +99,7 @@ export default function ItemModal({ product, lang, onClose }: ItemModalProps) {
                   ? product.price
                   : siteText[lang].offer}
               </p>
-              <p id="modal-desc">
-                {product.description
-                  ? getText(product.description)
-                  : siteText[lang].defaultDescription}
-              </p>
+              {description && <p id="modal-desc">{description}</p>}
             </div>
           </>
         )}

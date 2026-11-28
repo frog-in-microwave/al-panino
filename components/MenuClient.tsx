@@ -1,6 +1,6 @@
 "use client";
 
-import { useState, useEffect, useMemo, useRef, MouseEvent, useTransition } from "react";
+import { useState, useEffect, useMemo, useRef, MouseEvent, useTransition, CSSProperties } from "react";
 import categoriesData from "../app/data/categories.json";
 import itemsData from "../app/data/items.json";
 import FoodCard from "./FoodCard";
@@ -37,6 +37,14 @@ export default function MenuClient({ initialLang }: { initialLang: Language }) {
       (a, b) => (a.order || 9999) - (b.order || 9999)
     );
   }, []);
+
+  // Balanced columns per row on mobile (max 4 per row: e.g. 8 -> 4x2, 9 -> 3x3)
+  const mobileCols = useMemo(() => {
+    const count = categories.length;
+    if (count === 0) return 4;
+    const rows = Math.ceil(count / 4);
+    return Math.max(1, Math.ceil(count / rows));
+  }, [categories.length]);
 
   // 2. All available products
   const allProducts = useMemo(() => {
@@ -90,7 +98,7 @@ export default function MenuClient({ initialLang }: { initialLang: Language }) {
     return textObj[lang] || textObj.en || "";
   };
 
-  // Helper to shift mobile collapsed slider to show the active 4-item page
+  // Helper to shift mobile collapsed slider to show the active row/page
   const shiftSliderToActiveRow = (catId: string, smooth: boolean = true) => {
     const container = navScrollRef.current;
     if (!container) return;
@@ -100,10 +108,10 @@ export default function MenuClient({ initialLang }: { initialLang: Language }) {
     const activeIdx = categories.findIndex((c) => c.id === catId);
     if (activeIdx < 0) return;
 
-    const pageStartIdx = Math.floor(activeIdx / 4) * 4;
+    const pageIndex = Math.floor(activeIdx / mobileCols);
     const isRTL = document.documentElement.dir === "rtl";
 
-    if (pageStartIdx === 0) {
+    if (pageIndex === 0) {
       container.scrollTo({
         left: 0,
         behavior: smooth ? "smooth" : "auto",
@@ -116,32 +124,17 @@ export default function MenuClient({ initialLang }: { initialLang: Language }) {
         return;
       }
 
-      const targetChild = container.children[pageStartIdx] as HTMLElement | undefined;
       const maxScroll = Math.max(0, container.scrollWidth - container.clientWidth);
-      const isLastPage = pageStartIdx + 4 >= categories.length;
-
-      let targetLeft: number;
-      if (isLastPage) {
-        targetLeft = isRTL ? -maxScroll : maxScroll;
-      } else if (targetChild) {
-        targetLeft = isRTL
-          ? -(container.scrollWidth - (targetChild.offsetLeft + targetChild.offsetWidth))
-          : targetChild.offsetLeft;
-      } else {
-        targetLeft = isRTL ? -maxScroll : maxScroll;
-      }
+      const isLastPage = (pageIndex + 1) * mobileCols >= categories.length;
+      const offset = isLastPage
+        ? maxScroll
+        : Math.min(maxScroll, pageIndex * (container.clientWidth + 2));
+      const targetLeft = isRTL ? -offset : offset;
 
       container.scrollTo({
         left: targetLeft,
         behavior: smooth ? "smooth" : "auto",
       });
-
-      if (isRTL && container.scrollLeft === 0 && maxScroll > 0) {
-        container.scrollTo({
-          left: isLastPage ? maxScroll : Math.abs(targetLeft),
-          behavior: smooth ? "smooth" : "auto",
-        });
-      }
     }
   };
 
@@ -323,7 +316,11 @@ export default function MenuClient({ initialLang }: { initialLang: Language }) {
         aria-label="Menu categories"
       >
         <div className="nav-container">
-          <div className="nav-blocks-grid" ref={navScrollRef}>
+          <div
+            className="nav-blocks-grid"
+            ref={navScrollRef}
+            style={{ "--mobile-cols": mobileCols } as CSSProperties}
+          >
             {categories.map((cat) => {
               const isActive = activeCategory === cat.id;
 

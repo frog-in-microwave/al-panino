@@ -136,7 +136,11 @@
       "ar": "صوص"
     },
     "price": "100,000 L.L.",
-    "image": "/data/layout_images/logo_pic.avif",
+    "description": {
+      "en": "Choice of sauce: Avocado, Cocktail, Blanche (Hot), Honey Mustard, BBQ, Garlic, Tartar, Burrito, or Cheddar.",
+      "ar": "تشكيلة الصوصات: أفوكادو، كوكتيل، بلانش (حار)، خردل بالعسل، باربيكيو، ثوم، تارتار، بوريتو، أو شيدر."
+    },
+    "image": "/data/images/sauce.avif",
     "isAvailable": true
   },
   {
@@ -260,7 +264,11 @@
       "ar": "راب سوبريم"
     },
     "price": "500,000 L.L.",
-    "image": "/data/layout_images/logo_pic.avif",
+    "description": {
+      "en": "Smoked turkey slices with crisp iceberg lettuce, fresh tomatoes, cocktail sauce, creamy avocado sauce, and melted cheddar cheese wrapped in toasted tortilla.",
+      "ar": "شرائح حبش مدخن مع خس آيسبيرغ مقرمش، بندورة طازجة، صوص كوكتيل، صوص أفوكادو كريمي وجبنة شيدر ذائبة في خبز التورتيلا المحمص."
+    },
+    "image": "/data/images/supreme-wrap.avif",
     "isAvailable": true
   },
   {
@@ -528,7 +536,7 @@
       "ar": "سندويش دجاج (كبير)"
     },
     "price": "400,000 L.L.",
-    "image": "/data/layout_images/logo_pic.avif",
+    "image": "/data/images/chicken-sandwich.avif",
     "isAvailable": true
   },
   {
@@ -540,7 +548,7 @@
       "ar": "سندويش دجاج (صغير)"
     },
     "price": "250,000 L.L.",
-    "image": "/data/layout_images/logo_pic.avif",
+    "image": "/data/images/chicken-sandwich.avif",
     "isAvailable": true
   },
   {
@@ -552,7 +560,11 @@
       "ar": "سندويش سودة (كبير)"
     },
     "price": "400,000 L.L.",
-    "image": "/data/layout_images/logo_pic.avif",
+    "description": {
+      "en": "Tender sautéed chicken liver with creamy garlic toum sauce, crunchy pickles, fresh sliced tomatoes, and aromatic fresh mint.",
+      "ar": "سودة دجاج طرية مطهوة بعناية مع كريم الثوم، مخلل مقرمش، شرائح بندورة طازجة ونعناع أخضر."
+    },
+    "image": "/data/images/sawda-sandwich.avif",
     "isAvailable": true
   },
   {
@@ -564,7 +576,11 @@
       "ar": "سندويش سودة (صغير)"
     },
     "price": "250,000 L.L.",
-    "image": "/data/layout_images/logo_pic.avif",
+    "description": {
+      "en": "Tender sautéed chicken liver with creamy garlic toum sauce, crunchy pickles, fresh sliced tomatoes, and aromatic fresh mint.",
+      "ar": "سودة دجاج طرية مطهوة بعناية مع كريم الثوم، مخلل مقرمش، شرائح بندورة طازجة ونعناع أخضر."
+    },
+    "image": "/data/images/sawda-sandwich.avif",
     "isAvailable": true
   },
   {
@@ -977,8 +993,8 @@
     },
     "price": "800,000 L.L.",
     "description": {
-      "en": "Marinated tender grilled chicken breast fillets served with crispy french fries, Lebanese garlic cream, pickles, and fresh salad.",
-      "ar": "صحن صدور دجاج مشوية طرية متبلة تقدم مع بطاطا مقلية مقرمشة، كريم ثوم لبناني، مخلل وسلطة طازجة."
+      "en": "Marinated tender grilled chicken breast fillets served with crispy french fries, creamy coleslaw, pickles, and sauce.",
+      "ar": "صحن صدور دجاج مشوية طرية متبلة تقدم مع بطاطا مقلية مقرمشة، سلطة كولسلو، مخلل وصوص."
     },
     "image": "/data/images/grilled-chicken-plate.avif",
     "isAvailable": true
@@ -993,8 +1009,8 @@
     },
     "price": "800,000 L.L.",
     "description": {
-      "en": "Generous toasted chicken sub sliced into portions, served with golden french fries, dipping sauces, and crunchy pickles.",
-      "ar": "سندويش تشيكن صب مقطع ومحمص يقدم مع بطاطا مقلية ذهبية، صوصات ومخلل مشكل."
+      "en": "Generous toasted chicken sub sliced into portions, served with golden french fries, coleslaw, pickles, and sauce.",
+      "ar": "سندويش تشيكن صب مقطع ومحمص يقدم مع بطاطا مقلية ذهبية، سلطة كولسلو، مخلل وصوص."
     },
     "image": "/data/images/chicken-sub-plate.avif",
     "isAvailable": true
@@ -1009,8 +1025,8 @@
     },
     "price": "850,000 L.L.",
     "description": {
-      "en": "Sizzling Mexican grilled chicken with bell peppers, onions, fresh mushrooms, corn, served with avocado dip, crispy fries, and pickles.",
-      "ar": "طبق فاهيتا دجاج متبل مع الفليفلة والبصل والفطر الطازج والذرة، يقدم مع صوص أفوكادو، بطاطا مقلية ومخلل."
+      "en": "Sizzling Mexican grilled chicken with bell peppers, onions, fresh mushrooms, and corn, served with crispy fries, coleslaw, pickles, and sauce.",
+      "ar": "طبق فاهيتا دجاج متبل مع الفليفلة والبصل والفطر الطازج والذرة، يقدم مع بطاطا مقلية، سلطة كولسلو، مخلل وصوص."
     },
     "image": "/data/images/fajita-plate.avif",
     "isAvailable": true
@@ -1025,8 +1041,8 @@
     },
     "price": "800,000 L.L.",
     "description": {
-      "en": "Skewers of charcoal-grilled juicy chicken tawook, served with golden fries, authentic garlic whip, coleslaw salad, and pickles.",
-      "ar": "قطع شيش طاووق مشوية طرية تقدم مع بطاطا مقلية، كريم ثوم، سلطة كولسلو ومخلل خيار ولفت."
+      "en": "Skewers of charcoal-grilled juicy chicken tawook, served with golden fries, coleslaw salad, pickles, and sauce.",
+      "ar": "قطع شيش طاووق مشوية طرية تقدم مع بطاطا مقلية، سلطة كولسلو، مخلل وصوص."
     },
     "image": "/data/images/tawook-plate.avif",
     "isAvailable": true
@@ -1041,8 +1057,8 @@
     },
     "price": "800,000 L.L.",
     "description": {
-      "en": "Crispy breaded golden chicken escalope cutlet served with french fries, cocktail sauce, creamy coleslaw, and pickles.",
-      "ar": "شريحة إسكالوب دجاج بانيه مقلية مقرمشة تقدم مع بطاطا مقلية، صوص كوكتيل، سلطة كولسلو ومخلل."
+      "en": "Crispy breaded golden chicken escalope cutlet served with french fries, creamy coleslaw, pickles, and sauce.",
+      "ar": "شريحة إسكالوب دجاج بانيه مقلية مقرمشة تقدم مع بطاطا مقلية، سلطة كولسلو، مخلل وصوص."
     },
     "image": "/data/images/escalope-plate.avif",
     "isAvailable": true
@@ -1057,8 +1073,8 @@
     },
     "price": "1,300,000 L.L.",
     "description": {
-      "en": "Premium seasoned grilled shrimps served with crispy french fries, creamy tartar sauce, cocktail sauce, and pickles.",
-      "ar": "صحن قريدس مشوي متبل فاخر يقدم مع بطاطا مقلية مقرمشة، صوص تارتار، صوص كوكتيل ومخلل."
+      "en": "Premium seasoned grilled shrimps served with crispy french fries, coleslaw, pickles, and sauce.",
+      "ar": "صحن قريدس مشوي متبل فاخر يقدم مع بطاطا مقلية مقرمشة، سلطة كولسلو، مخلل وصوص."
     },
     "image": "/data/images/grilled-shrimp-plate.avif",
     "isAvailable": true
@@ -1073,8 +1089,8 @@
     },
     "price": "1,100,000 L.L.",
     "description": {
-      "en": "Golden crispy breaded fried shrimps served with tartar sauce, cocktail sauce, hot french fries, and pickles.",
-      "ar": "صحن قريدس بانيه مقلي مقرمش يقدم مع صوص تارتار، صوص كوكتيل، بطاطا مقلية ومخلل."
+      "en": "Golden crispy breaded fried shrimps served with hot french fries, coleslaw, pickles, and sauce.",
+      "ar": "صحن قريدس بانيه مقلي مقرمش يقدم مع بطاطا مقلية، سلطة كولسلو، مخلل وصوص."
     },
     "image": "/data/images/fried-shrimp-plate.avif",
     "isAvailable": true
@@ -1089,8 +1105,8 @@
     },
     "price": "650,000 L.L.",
     "description": {
-      "en": "3 golden crispy fried chicken tenders served with french fries, coleslaw, garlic dip, and cocktail sauce.",
-      "ar": "٣ قطع دجاج كرسبي مقرمشة تقدم مع بطاطا مقلية، سلطة كولسلو، ثوم وصوص كوكتيل."
+      "en": "3 golden crispy fried chicken tenders served with french fries, coleslaw, pickles, sauce, and an additional toum (garlic) sauce.",
+      "ar": "٣ قطع دجاج كرسبي مقرمشة تقدم مع بطاطا مقلية، سلطة كولسلو، مخلل، صوص وصوص ثوم إضافي."
     },
     "image": "/data/images/crispy-plate-3pcs.avif",
     "isAvailable": true
@@ -1105,8 +1121,8 @@
     },
     "price": "750,000 L.L.",
     "description": {
-      "en": "5 crunchy golden fried chicken tenders served with french fries, coleslaw, garlic dip, and cocktail sauce.",
-      "ar": "٥ قطع دجاج كرسبي مقرمشة مع بطاطا مقلية، سلطة كولسلو، ثوم وصوص كوكتيل."
+      "en": "5 crunchy golden fried chicken tenders served with french fries, coleslaw, pickles, sauce, and an additional toum (garlic) sauce.",
+      "ar": "٥ قطع دجاج كرسبي مقرمشة تقدم مع بطاطا مقلية، سلطة كولسلو، مخلل، صوص وصوص ثوم إضافي."
     },
     "image": "/data/images/crispy-plate-5pcs.avif",
     "isAvailable": true
@@ -1121,10 +1137,10 @@
     },
     "price": "800,000 L.L.",
     "description": {
-      "en": "6 golden crispy fried chicken tenders served with french fries, coleslaw, garlic dip, pickles, and cocktail sauce.",
-      "ar": "٦ قطع دجاج كرسبي مقرمشة تقدم مع بطاطا مقلية، سلطة كولسلو، مخلل، ثوم وصوص كوكتيل."
+      "en": "6 golden crispy fried chicken tenders served with french fries, coleslaw, pickles, sauce, and an additional toum (garlic) sauce.",
+      "ar": "٦ قطع دجاج كرسبي مقرمشة تقدم مع بطاطا مقلية، سلطة كولسلو، مخلل، صوص وصوص ثوم إضافي."
     },
-    "image": "/data/layout_images/logo_pic.avif",
+    "image": "/data/images/crispy-plate-6pcs.avif",
     "isAvailable": true
   },
   {
@@ -1137,8 +1153,8 @@
     },
     "price": "1,000,000 L.L.",
     "description": {
-      "en": "8 pieces of crunchy fried chicken strips, large french fries, coleslaw salad, garlic sauce, and cocktail sauce.",
-      "ar": "٨ قطع دجاج كرسبي مقرمشة، بطاطا مقلية كبيرة، سلطة كولسلو، ثوم وصوص كوكتيل."
+      "en": "8 pieces of crunchy fried chicken strips served with large french fries, coleslaw, pickles, sauce, and an additional toum (garlic) sauce.",
+      "ar": "٨ قطع دجاج كرسبي مقرمشة تقدم مع بطاطا مقلية كبيرة، سلطة كولسلو، مخلل، صوص وصوص ثوم إضافي."
     },
     "image": "/data/images/crispy-plate-8pcs.avif",
     "isAvailable": true
@@ -1153,8 +1169,8 @@
     },
     "price": "1,100,000 L.L.",
     "description": {
-      "en": "10 pieces of crunchy fried chicken strips served with large fries, coleslaw salad, garlic dip, and sauces.",
-      "ar": "١٠ قطع دجاج كرسبي مقرمشة تقدم مع بطاطا مقلية كبيرة، كولسلو، ثوم وصوصات."
+      "en": "10 pieces of crunchy fried chicken strips served with large french fries, coleslaw, pickles, sauce, and an additional toum (garlic) sauce.",
+      "ar": "١٠ قطع دجاج كرسبي مقرمشة تقدم مع بطاطا مقلية كبيرة، سلطة كولسلو، مخلل، صوص وصوص ثوم إضافي."
     },
     "image": "/data/images/crispy-plate-10pcs.avif",
     "isAvailable": true
@@ -1169,10 +1185,10 @@
     },
     "price": "1,440,000 L.L.",
     "description": {
-      "en": "12 pieces of crunchy fried chicken strips served with large french fries, coleslaw salad, pickles, garlic dip, and cocktail sauce.",
-      "ar": "١٢ قطعة دجاج كرسبي مقرمشة تقدم مع بطاطا مقلية كبيرة، سلطة كولسلو، مخلل، ثوم وصوص كوكتيل."
+      "en": "12 pieces of crunchy fried chicken strips served with large french fries, coleslaw, pickles, sauce, and an additional toum (garlic) sauce.",
+      "ar": "١٢ قطعة دجاج كرسبي مقرمشة تقدم مع بطاطا مقلية كبيرة، سلطة كولسلو، مخلل، صوص وصوص ثوم إضافي."
     },
-    "image": "/data/layout_images/logo_pic.avif",
+    "image": "/data/images/crispy-plate-12pcs.avif",
     "isAvailable": true
   },
   {
@@ -1185,8 +1201,8 @@
     },
     "price": "1,600,000 L.L.",
     "description": {
-      "en": "15 pieces of crispy golden chicken tenders with extra large fries, double coleslaw, garlic dip, and cocktail sauces.",
-      "ar": "١٥ قطعة دجاج كرسبي مقرمشة مع بطاطا مقلية عائلية، سلطة كولسلو مضاعفة وصوصات."
+      "en": "15 pieces of crispy golden chicken tenders served with extra large french fries, double coleslaw, pickles, sauce, and an additional toum (garlic) sauce.",
+      "ar": "١٥ قطعة دجاج كرسبي مقرمشة تقدم مع بطاطا مقلية عائلية، سلطة كولسلو مضاعفة، مخلل، صوص وصوص ثوم إضافي."
     },
     "image": "/data/images/crispy-plate-15pcs.avif",
     "isAvailable": true
@@ -1201,8 +1217,8 @@
     },
     "price": "2,700,000 L.L.",
     "description": {
-      "en": "Mega 25-piece crispy fried chicken tender feast, family-sized french fries, large coleslaw, pickles, garlic whip, and dipping sauces.",
-      "ar": "وجبة كرسبي عائلية ميغا ٢٥ قطعة مقرمشة، بطاطا مقلية عائلية كبيرة، كولسلو، مخلل، كريم ثوم وصوصات متنوعة."
+      "en": "Mega 25-piece crispy fried chicken tender feast served with family-sized french fries, large coleslaw, pickles, sauce, and an additional toum (garlic) sauce.",
+      "ar": "وجبة كرسبي عائلية ميغا ٢٥ قطعة مقرمشة تقدم مع بطاطا مقلية عائلية كبيرة، سلطة كولسلو، مخلل، صوص وصوص ثوم إضافي."
     },
     "image": "/data/images/crispy-plate-25pcs.avif",
     "isAvailable": true
@@ -1217,8 +1233,8 @@
     },
     "price": "650,000 L.L.",
     "description": {
-      "en": "Half charcoal-grilled seasoned chicken served with golden french fries, rice, coleslaw, authentic garlic whip, and pickles.",
-      "ar": "نصف فروج مشوي متبل على الفحم يقدم مع بطاطا مقلية، أرز، سلطة كولسلو، كريم ثوم ومخلل."
+      "en": "Half charcoal-grilled seasoned chicken served with golden french fries, rice, coleslaw, pickles, and sauce.",
+      "ar": "نصف فروج مشوي متبل على الفحم يقدم مع بطاطا مقلية، أرز، سلطة كولسلو، مخلل وصوص."
     },
     "image": "/data/images/half-grilled-chicken.avif",
     "isAvailable": true
@@ -1233,8 +1249,8 @@
     },
     "price": "1,200,000 L.L.",
     "description": {
-      "en": "Whole tender grilled chicken seasoned with aromatic Mediterranean spices, served with french fries, rice, coleslaw, garlic dip, and pickles.",
-      "ar": "فروج مشوي كامل متبل بالأعشاب والبهارات اللذيذة يقدم مع بطاطا مقلية، أرز، سلطة كولسلو، كريم ثوم ومخلل."
+      "en": "Whole tender grilled chicken seasoned with aromatic Mediterranean spices, served with french fries, rice, coleslaw, pickles, and sauce.",
+      "ar": "فروج مشوي كامل متبل بالأعشاب والبهارات اللذيذة يقدم مع بطاطا مقلية، أرز، سلطة كولسلو، مخلل وصوص."
     },
     "image": "/data/images/whole-grilled-chicken.avif",
     "isAvailable": true
@@ -1248,7 +1264,11 @@
       "ar": "مشروب غازي"
     },
     "price": "100,000 L.L.",
-    "image": "/data/layout_images/logo_pic.avif",
+    "description": {
+      "en": "Chilled soft drink: Pepsi, Mirinda, or 7Up.",
+      "ar": "مشروب غازي بارد: بيبسي، ميرندا، أو سفن أب."
+    },
+    "image": "/data/images/soft-drink.avif",
     "isAvailable": true
   },
   {
@@ -1260,7 +1280,7 @@
       "ar": "ماء (صغير)"
     },
     "price": "30,000 L.L.",
-    "image": "/data/layout_images/logo_pic.avif",
+    "image": "/data/images/water-small.avif",
     "isAvailable": true
   },
   {
@@ -1272,7 +1292,7 @@
       "ar": "ماء (كبير)"
     },
     "price": "60,000 L.L.",
-    "image": "/data/layout_images/logo_pic.avif",
+    "image": "/data/images/water-big.avif",
     "isAvailable": true
   },
   {
@@ -1284,7 +1304,7 @@
       "ar": "لبن"
     },
     "price": "100,000 L.L.",
-    "image": "/data/layout_images/logo_pic.avif",
+    "image": "/data/images/laban.avif",
     "isAvailable": true
   },
   {
@@ -1295,8 +1315,8 @@
       "en": "Sparkling Water",
       "ar": "مياه غازية"
     },
-    "price": "",
-    "image": "/data/layout_images/logo_pic.avif",
+    "price": "60,000 L.L.",
+    "image": "/data/images/sparkling-water.avif",
     "isAvailable": true
   }
 ]

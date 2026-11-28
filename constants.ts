@@ -47,7 +47,7 @@ export const branches = [
       ar: "فرع الغازية",
     },
     phone: "+96171254251",
-    phoneDisplay: "+961 71 254 251",
+    phoneDisplay: " 71 254 251",
     whatsapp: "+96171254251",
     address: {
       en: "Main Street, Ghazieh, South Lebanon",
