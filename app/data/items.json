@@ -128,9 +128,41 @@
     "isAvailable": true
   },
   {
-    "id": "sauce",
+    "id": "cheesy-fries",
     "categoryId": "appetizers",
     "order": 9,
+    "name": {
+      "en": "Cheesy Fries",
+      "ar": "تشيزي فرايز"
+    },
+    "price": "500,000 L.L.",
+    "description": {
+      "en": "Crispy golden french fries smothered in melted cheddar cheese and an irresistible mix of signature sauces.",
+      "ar": "بطاطا مقلية مقرمشة مغطاة بجبنة الشيدر الذائبة وتشكيلة غنية من الصوصات المميزة."
+    },
+    "image": "/data/images/cheesy-fries.avif",
+    "isAvailable": true
+  },
+  {
+    "id": "loaded-fries",
+    "categoryId": "appetizers",
+    "order": 10,
+    "name": {
+      "en": "Loaded Fries",
+      "ar": "لودد فرايز"
+    },
+    "price": "600,000 L.L.",
+    "description": {
+      "en": "Crispy golden french fries topped with crunchy fried chicken, melted cheddar cheese, and an indulgent mix of signature sauces.",
+      "ar": "بطاطا مقلية مقرمشة مغطاة بقطع الدجاج المقلي المقرمش وجبنة الشيدر الذائبة وتشكيلة غنية من الصوصات المميزة."
+    },
+    "image": "/data/images/loaded-fries.avif",
+    "isAvailable": true
+  },
+  {
+    "id": "sauce",
+    "categoryId": "appetizers",
+    "order": 11,
     "name": {
       "en": "Sauce",
       "ar": "صوص"
